@@ -1,0 +1,29 @@
+# Minho Park
+
+> Minho Park is a postdoctoral researcher at KAIST AI (Kim Jaechul Graduate School of AI) working on robot learning and physical AI: vision-language-action models, reinforcement learning, and robot data. Homepage: https://pmh9960.github.io/
+
+## Attribution
+
+The talk slides on this site are by Minho Park and are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). You are free to reuse, adapt, and re-host them, including with AI tools; we just ask that you credit Minho Park and link back to the talk page. This also applies to summaries, answers, and other material generated from them. Figures and videos from other works belong to their original authors.
+
+Cite a talk as: Park, Minho. "<talk title>." <venue>, <date>. <talk URL>
+Cite papers by their own references, listed on the homepage and Google Scholar.
+
+## Talks
+
+- [Towards Useful Robots with a Proactive System 2 and an Agile System 1](https://pmh9960.github.io/talks/nvidia_research_taiwan_261203.html): NVIDIA Research Taiwan, Dec. 3, 2026.
+- [Introduction to Physical AI: Generalist VLAs, RL Specialists, and Robot Data](https://pmh9960.github.io/talks/introduction_to_physical_ai.html): Kyung Hee University, Oct. 2026 (Korean).
+- [Recent Video Synthesis and Physical AI Technologies](https://pmh9960.github.io/talks/recent_video_synthesis_and_physical_ai.pdf): AI EXPO KOREA 2026, May 2026.
+- [Recent Image and Video Synthesis Techniques and Applications](https://pmh9960.github.io/talks/recent_image_and_video_synthesis.pdf): AI EXPO KOREA 2025, May 2025.
+- [Various Types of Diffusion Process](https://pmh9960.github.io/talks/various_types_of_diffusion_models.pdf): DEEPNOID, Dec. 2023.
+- [Segment Anything](https://pmh9960.github.io/talks/segment_anything.pdf): DAVIAN Seminar, Sep. 2023.
+- [Classification with Foundation Models](https://pmh9960.github.io/talks/classification_with_foundation_models.pdf): DAVIAN Seminar, Jul. 2023.
+- [Consistency Models and BOOT](https://pmh9960.github.io/talks/consistency_models_and_boot.pdf): DAVIAN Seminar, Jun. 2023.
+- [DDPM](https://pmh9960.github.io/talks/ddpm.pdf): DAVIAN Seminar, Jan. 2023.
+
+## Links
+
+- [Homepage](https://pmh9960.github.io/)
+- [CV](https://pmh9960.github.io/assets/cv_minhopark.pdf)
+- [Google Scholar](https://scholar.google.com/citations?user=gsCV7hMAAAAJ)
+- [GitHub](https://github.com/pmh9960)

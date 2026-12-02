@@ -12,3 +12,9 @@ Personal homepage served by GitHub Pages from `master`.
 - The preamble wraps `\cventry` and `\cvitem` so an entry never splits across pages. Check page breaks after every change anyway.
 - Don't confuse it with the PhD thesis project (`69b3b8c5d9044e76a16b2e04`).
 - Never commit Overleaf git tokens or link-sharing URLs (`/read/...`, `/edit/...`); this repo is public.
+
+## Talks
+
+- `talks/*.html` are built by `C:\Users\MinhoPark\orca\talks\tools\export-html` (see its README). Don't hand-edit them; re-export instead, so every talk keeps the same credit system (end Citation page, hover credit link, CC BY 4.0 notice, and author/citation metadata).
+- When adding a talk, also add it to `llms.txt`. For a PDF talk, add it to `pdf_attribution.py` in that tool and run it.
+- Unlisted talks (for example ETRI 2026-11-25) keep `noindex` and stay out of `llms.txt`.
