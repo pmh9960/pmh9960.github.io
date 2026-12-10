@@ -11,8 +11,8 @@ Cite papers by their own references, listed on the homepage and Google Scholar.
 
 ## Talks
 
-- [Introduction to Physical AI: Generalist VLAs, RL Specialists, and Robot Data](https://pmh9960.github.io/talks/introduction_to_physical_ai_keti.html): KETI (Korea Electronics Technology Institute), Dec. 2026 (Korean). A shorter, updated version of the Kyung Hee University talk below.
 - [Towards Useful Robots with a Proactive System 2 and an Agile System 1](https://pmh9960.github.io/talks/nvidia_research_taiwan_261203.html): NVIDIA Research Taiwan, Dec. 3, 2026.
+- [Introduction to Physical AI: Generalist VLAs, RL Specialists, and Robot Data](https://pmh9960.github.io/talks/introduction_to_physical_ai_keti.html): KETI (Korea Electronics Technology Institute), Dec. 2026 (Korean). A shorter, updated version of the Kyung Hee University talk below.
 - [Introduction to Physical AI: Generalist VLAs, RL Specialists, and Robot Data](https://pmh9960.github.io/talks/introduction_to_physical_ai.html): Kyung Hee University, Oct. 2026 (Korean).
 - [Recent Video Synthesis and Physical AI Technologies](https://pmh9960.github.io/talks/recent_video_synthesis_and_physical_ai.pdf): AI EXPO KOREA 2026, May 2026.
 - [Recent Image and Video Synthesis Techniques and Applications](https://pmh9960.github.io/talks/recent_image_and_video_synthesis.pdf): AI EXPO KOREA 2025, May 2025.
