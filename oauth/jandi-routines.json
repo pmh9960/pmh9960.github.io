@@ -1,0 +1,10 @@
+{
+  "client_id": "https://pmh9960.github.io/oauth/jandi-routines.json",
+  "client_name": "routines",
+  "client_uri": "https://pmh9960.github.io/",
+  "redirect_uris": ["http://127.0.0.1:8798/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "api"
+}
