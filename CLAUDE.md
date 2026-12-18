@@ -19,6 +19,12 @@ Personal homepage served by GitHub Pages from `master`.
 - Check with `python tools/teaser_aspect.py`; `--fix` pads out-of-range images (PNG/JPG/GIF) with white, centered, to the nearest bound.
 - Don't put a near-square or very wide figure in as is: crop it or let the script pad it. Re-encode out-of-range videos with ffmpeg `pad`.
 
+## [NEW] tag on publications
+
+- A conference paper keeps `[NEW]` only until its conference starts; remove the tag once the first day of the conference has passed (e.g. CoRL 2026 is past, ICLR 2027 is not).
+- An arXiv preprint keeps `[NEW]` for 12 months after it was posted, or until it moves to a conference entry.
+- Check every `[NEW]` tag whenever you edit the publications list.
+
 ## Talks
 
 - `talks/*.html` are built by `C:\Users\MinhoPark\orca\talks\tools\export-html` (see its README). Don't hand-edit them; re-export instead, so every talk keeps the same credit system (end Citation page, hover credit link, CC BY 4.0 notice, and author/citation metadata).
