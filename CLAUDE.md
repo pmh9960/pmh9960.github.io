@@ -15,7 +15,7 @@ Personal homepage served by GitHub Pages from `master`.
 
 ## Publication teasers
 
-- Every teaser in `research/teaser/` must have a width/height ratio between 1.6 and 2.1 (16:9 is 1.78), so all teasers in the list are about the same height.
+- Every teaser in `research/teaser/` must have a width/height ratio between 1.6 and 4.0 (16:9 is 1.78). A near-square figure stands out much taller than the rest; wide figures up to 4.0 are fine.
 - Check with `python tools/teaser_aspect.py`; `--fix` pads out-of-range images (PNG/JPG/GIF) with white, centered, to the nearest bound.
 - Don't put a near-square or very wide figure in as is: crop it or let the script pad it. Re-encode out-of-range videos with ffmpeg `pad`.
 
